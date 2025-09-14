@@ -1,0 +1,18 @@
+google-adk==1.11.0
+litellm==1.70.2
+twilio==9.7.2
+sqlite4
+aiosqlite
+asyncio
+gradio
+python-dotenv
+logging
+plotly
+tabulate
+pandas
+# requirements for vector database and OpenAI
+sentence_transformers
+qdrant-client
+openai
+numpy==1.26.4
+fastparquet
